@@ -1,7 +1,23 @@
 {
-  "updated": "2026-11-29",
+  "updated": "2026-11-30",
   "source": "https://www.rfi.fr/fr/auteur/rapha%C3%ABlle-constant/",
   "episodes": [
+    {
+      "id": "20261129-au-temps-des-arbres-dans-le-parc-national-de-forets",
+      "title": "Au temps des arbres, dans le Parc national de Forêts",
+      "show": "Si loin si proche",
+      "showKey": "recit",
+      "place": "",
+      "country": "",
+      "date": "Nov. 2026",
+      "sort": "20261129",
+      "url": "https://www.rfi.fr/fr/podcasts/si-loin-si-proche/20261129-au-temps-des-arbres-dans-le-parc-national-de-for%C3%AAts",
+      "image": "https://s.rfi.fr/media/display/d9cc1e0e-e9b9-11f1-9172-77d069279b82/w:1280/p:16x9/C-Xavier-Massotte.jpg",
+      "blurb": "",
+      "durationSec": 2910,
+      "flagship": true,
+      "format": "long"
+    },
     {
       "id": "20260719-a-abidjan-dans-la-roue-de-yasmine-diawara",
       "title": "À Abidjan, dans la roue de Yasmine Diawara",
@@ -267,16 +283,16 @@
       "format": "long",
       "companions": [
         {
-          "title": "Tchad : comment les sage-femmes humanitaires sauvent la vie des femmes enceintes dans des camps de réfugiés ?",
-          "url": "https://www.rfi.fr/fr/podcasts/le-conseil-sant%C3%A9/20250820-tchad-comment-les-sage-femmes-humanitaires-sauvent-la-vie-des-femmes-enceintes-dans-des-camps-de-r%C3%A9fugi%C3%A9s",
-          "durationSec": 124,
-          "show": "Le Conseil Santé"
-        },
-        {
           "title": "Au Tchad, les sages-femmes humanitaires, héroïnes de la santé maternelle en zone d’urgence",
           "url": "https://www.rfi.fr/fr/podcasts/priorité-santé/20250820-au-tchad-les-sages-femmes-humanitaires-héroïnes-de-la-santé-maternelle-en-zone-d-urgence",
           "durationSec": 2909,
           "show": "Priorité Santé"
+        },
+        {
+          "title": "Tchad : comment les sage-femmes humanitaires sauvent la vie des femmes enceintes dans des camps de réfugiés ?",
+          "url": "https://www.rfi.fr/fr/podcasts/le-conseil-sant%C3%A9/20250820-tchad-comment-les-sage-femmes-humanitaires-sauvent-la-vie-des-femmes-enceintes-dans-des-camps-de-r%C3%A9fugi%C3%A9s",
+          "durationSec": 124,
+          "show": "Le Conseil Santé"
         }
       ]
     },
