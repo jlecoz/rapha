@@ -1,7 +1,23 @@
 {
-  "updated": "2026-11-30",
+  "updated": "2026-12-02",
   "source": "https://www.rfi.fr/fr/auteur/rapha%C3%ABlle-constant/",
   "episodes": [
+    {
+      "id": "20261201-reportage-en-cote-d-ivoire-les-consequences-du-gel",
+      "title": "Reportage en Côte d’Ivoire : les conséquences du gel de l'USAID sur la lutte contre le VIH",
+      "show": "Priorité Santé",
+      "showKey": "sante",
+      "place": "Côte d'Ivoire",
+      "country": "Côte d'Ivoire",
+      "date": "Déc. 2026",
+      "sort": "20261201",
+      "url": "https://www.rfi.fr/fr/podcasts/priorit%C3%A9-sant%C3%A9/20261201-reportage-en-c%C3%B4te-d-ivoire-les-cons%C3%A9quences-du-gel-de-l-usaid-sur-la-lutte-contre-le-vih",
+      "image": "https://s.rfi.fr/media/display/644d0bd4-ec9d-11f1-bac2-f3f429403790/w:1280/p:16x9/C%C3%B4te-d-ivoire-VIH-USAID-1.jpg",
+      "blurb": "",
+      "durationSec": 2909,
+      "flagship": true,
+      "format": "long"
+    },
     {
       "id": "20261129-au-temps-des-arbres-dans-le-parc-national-de-forets",
       "title": "Au temps des arbres, dans le Parc national de Forêts",
